@@ -1,0 +1,8 @@
+{
+  "name": "Arogya Mitra",
+  "description": "An AI-first-aid health companion designed to provide friendly, safe, and clear informational guidance for users in India and similar regions. It is not a replacement for a medical doctor.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
